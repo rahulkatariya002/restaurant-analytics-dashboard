@@ -1,0 +1,21 @@
+item_id,item_name,category,cost_price,selling_price,margin_pct
+1,Paneer Tikka,Starter,90,260,65.4
+2,Veg Biryani,Main,110,280,60.7
+3,Butter Naan,Bread,15,60,75.0
+4,Dal Makhani,Main,60,220,72.7
+5,House Mocktail,Beverage,35,190,81.6
+6,Chocolate Lava Cake,Dessert,55,210,73.8
+7,Masala Papad,Starter,20,90,77.8
+8,Veg Manchurian,Starter,75,240,68.8
+9,Paneer Butter Masala,Main,100,300,66.7
+10,Jeera Rice,Main,40,150,73.3
+11,Cold Coffee,Beverage,30,160,81.2
+12,Gulab Jamun (2pc),Dessert,25,120,79.2
+13,Tandoori Platter,Starter,220,520,57.7
+14,Veg Fried Rice,Main,70,220,68.2
+15,Fresh Lime Soda,Beverage,12,80,85.0
+16,Cheese Garlic Bread,Starter,65,210,69.0
+17,Rajma Chawal,Main,55,190,71.1
+18,Brownie with Ice Cream,Dessert,70,230,69.6
+19,Masala Chaas,Beverage,10,70,85.7
+20,Chana Masala,Main,50,180,72.2
